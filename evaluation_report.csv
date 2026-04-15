@@ -1,0 +1,21 @@
+model,intent,fact_recall,tone_alignment,hallucination_score,avg_score
+gpt-4o-mini,Follow up after job interview,100.0,100.0,100,100.0
+gpt-4o-mini,Request refund for defective product,100.0,80.0,100,93.33333333333333
+gpt-4o-mini,Reschedule a business meeting,100.0,90.0,100,96.66666666666667
+gpt-4o-mini,Project collaboration proposal,100.0,90.0,100,96.66666666666667
+gpt-4o-mini,Complaint about delayed delivery,100.0,70.0,100,90.0
+gpt-4o-mini,Request for leave approval,100.0,90.0,100,96.66666666666667
+gpt-4o-mini,Sales pitch follow-up email,100.0,90.0,100,96.66666666666667
+gpt-4o-mini,Apology for missed deadline,100.0,90.0,100,96.66666666666667
+gpt-4o-mini,Invitation to webinar,66.66666666666666,90.0,100,85.55555555555554
+gpt-4o-mini,Request for information from HR,100.0,90.0,100,96.66666666666667
+gpt-4o,Follow up after job interview,100.0,100.0,100,100.0
+gpt-4o,Request refund for defective product,100.0,100.0,100,100.0
+gpt-4o,Reschedule a business meeting,100.0,100.0,100,100.0
+gpt-4o,Project collaboration proposal,100.0,90.0,0,63.333333333333336
+gpt-4o,Complaint about delayed delivery,100.0,80.0,100,93.33333333333333
+gpt-4o,Request for leave approval,100.0,100.0,100,100.0
+gpt-4o,Sales pitch follow-up email,100.0,90.0,100,96.66666666666667
+gpt-4o,Apology for missed deadline,100.0,90.0,100,96.66666666666667
+gpt-4o,Invitation to webinar,100.0,90.0,100,96.66666666666667
+gpt-4o,Request for information from HR,100.0,90.0,100,96.66666666666667
